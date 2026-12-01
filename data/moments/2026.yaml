@@ -5,6 +5,33 @@
 # Optional: url (link for title); type = preset (show/tv📺 game🎮 music🎧 book📚 movie🍿 podcast🎙️ restaurant🍳 baby🍼 url🔗) OR any single emoji (e.g. 🏎️ 🎭).
 # Deprecated: icon — use type with the emoji instead.
 
+- date: "2026-11-30"
+  type: restaurant
+  title: 王源吉大铁锅
+  note: 黑五买的，开锅比上次成功
+- date: "2026-11-29"
+  type: url
+  title: "hallelujahjeff/qud-zh-workshop: Caves of Qud lang-experimental分支 简体中文汉化补丁"
+  url: https://github.com/hallelujahjeff/qud-zh-workshop
+- date: "2026-11-28"
+  type: baby
+  title: 噜子的词汇量拓展了：面面，婆婆（bubble），霉霉
+- date: "2026-11-28"
+  type: baby
+  title: 看到羊会大叫 baa baa baa.
+- date: "2026-11-28"
+  type: baby
+  title: 在 target 的图书区走不动道。
+- date: "2026-11-27"
+  type: url
+  title: "冰岛游记——说走就走一瀑再布的抹茶味冰与火之歌 | 椒盐豆豉"
+  url: https://blog.douchi.space/iceland/#gsc.tab=0
+- date: "2026-11-27"
+  type: baby
+  title: 看见狗狗除了会说狗狗以外，还会对狗叫 woof woof
+- date: "2026-11-27"
+  type: baby
+  title: 之前喜欢找我点读，现在问她monkey在哪里她能正确找到monkey了。
 - date: "2026-11-23"
   type: podcast
   title: 谁能告诉我，Roguelike 到底是什么：详细介绍“柏林诠释”

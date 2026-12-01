@@ -5,29 +5,23 @@
 # YAML date objects with strings.
 # Order doesn't matter — the template sorts by `start` desc.
 items:
+  - start: "2026-12-01"
+    text: 用「给女儿做玩具」为由购入了 3D 打印机
   - start: "2026-11-12"
-    text: 时之笛重制开始！
+    text: 时之笛重制开始
   - start: "2026-11-10"
-    text: daddit 上的网友说随着年龄的增长，idgaf 的程度也缓步提升，我表示认同。
+    text: daddit 上的网友说随着年龄的增长，idgaf 的程度也缓步提升，我表示认同
   - start: "2026-11-07"
-    text: 戒断除咖啡、茶、椰子水、气泡水以外的所有饮品。
-  - start: "2026-11-06"
-    text: 随身携带牙线。
+    text: 戒断除咖啡、茶、椰子水、气泡水以外的所有饮品
   - start: "2026-10-13"
     text: 又开始看 The Wire S01 了
   - start: "2026-10-07"
     text: 看美食节目导致做饭热情高涨
   - start: "2026-10-03"
     text: "在机核收听[「拉普拉塔往事：在博尔赫斯之前」](https://www.gcores.com/albums/263)系列节目"
-  - start: "2026-07-13"
-    text: 在 Steam Deck 上玩 Goodnight Universe，非常感人的游戏
-  - start: "2026-07-11"
-    text: 在读 Sanderson 的 Wax and Wayne 系列
   - start: "2026-06-27"
     text: 在新漫画追《镖人》更新
   - start: "2026-07-05"
     text: 学习拉花
-  - start: "2026-06-07"
-    text: "实践「爵士乐育儿理论」（Why 4 Jazz 的 [这期节目](https://www.xiaoyuzhoufm.com/episode/69f29da9f63496bb0e1360a4)）"
   - start: "2026-08-01"
     text: 找到了一些看纸质书的乐趣

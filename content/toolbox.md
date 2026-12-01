@@ -7,7 +7,7 @@ title = "工具箱"
 ## 基调和实操
 
 
-updated on 2026-11-24
+updated on 2026-12-01
 
 ### 基调
 
@@ -43,7 +43,7 @@ cli_tools=(
 cask_apps=(
   1password 1password-cli ghostty applite
   anki claude claude-code codexbar handy iina keka obsidian maccy
-  lm-studio loop netnewswire pearcleaner shottr skim squirrel-app steam
+  lm-studio loop netnewswire orcaslicer pearcleaner shottr skim squirrel-app steam
   positron telegram thaw zen
 )
 
@@ -233,6 +233,8 @@ sudo scutil --set HostName new-host-name
 - [Obsidian Web Clipper](https://stephango.com/obsidian-web-clipper)
 - [omp — a coding agent with the IDE wired in](https://omp.sh/)
 - [OpenLogi](https://github.com/AprilNEA/OpenLogi)
+- [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer)
+  - [makerworld-to-snapmaker-u1](https://github.com/Dragon2203/makerworld-to-snapmaker-u1)
 - [PCalc](https://pcalc.com/)
 - [Pearcleaner](https://github.com/alienator88/Pearcleaner)
 - [Permute 3](https://software.charliemonroe.net/permute/)
