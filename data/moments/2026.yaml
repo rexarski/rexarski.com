@@ -5,6 +5,9 @@
 # Optional: url (link for title); type = preset (show/tv📺 game🎮 music🎧 book📚 movie🍿 podcast🎙️ restaurant🍳 baby🍼 url🔗) OR any single emoji (e.g. 🏎️ 🎭).
 # Deprecated: icon — use type with the emoji instead.
 
+- date: "2026-12-03"
+  type: 🚴‍♂️
+  title: "发现了 [intervals.icu](https://intervals.icu/) 这个网站"
 - date: "2026-11-30"
   type: restaurant
   title: 王源吉大铁锅

@@ -5,6 +5,10 @@
 # YAML date objects with strings.
 # Order doesn't matter — the template sorts by `start` desc.
 items:
+  - start: "2026-12-03"
+    text: 看 Blade Runner 2099
+  - start: "2026-12-01"
+    text: "挑战 [24 Days of Zwiftmas](https://zwiftinsider.com/24-days-of-zwiftmas/)"
   - start: "2026-12-01"
     text: 用「给女儿做玩具」为由购入了 3D 打印机
   - start: "2026-11-12"
