@@ -1,6 +1,6 @@
 {
   "model": "text-embedding-embeddinggemma-300m-qat",
-  "generated_at": "2026-11-14T22:39:26.941691+00:00",
+  "generated_at": "2026-12-06T02:47:20.112141+00:00",
   "posts": {
     "posts/2022-09-05-sentiment-analysis.md": {
       "title": "Sentiment analysis 只是有点用处",
@@ -389,16 +389,16 @@
           "score": 0.785875
         },
         {
+          "post_key": "posts/2026-12-05-koreader-notes.md",
+          "content_path": "posts/2026-12-05-koreader-notes",
+          "title": "KOReader 配置备忘",
+          "score": 0.688788
+        },
+        {
           "post_key": "posts/2025-03-04-make-internet-experience-great-again.md",
           "content_path": "posts/2025-03-04-make-internet-experience-great-again",
           "title": "复古就是 Make Internet Experience Great Again",
           "score": 0.659354
-        },
-        {
-          "post_key": "posts/2025-08-29-hardware-bandwidth.md",
-          "content_path": "posts/2025-08-29-hardware-bandwidth",
-          "title": "硬件带宽",
-          "score": 0.658419
         }
       ]
     },
@@ -864,16 +864,16 @@
           "score": 0.741892
         },
         {
+          "post_key": "posts/2026-12-05-koreader-notes.md",
+          "content_path": "posts/2026-12-05-koreader-notes",
+          "title": "KOReader 配置备忘",
+          "score": 0.713037
+        },
+        {
           "post_key": "posts/2025-09-01-my-productivity-workflow-2025.md",
           "content_path": "posts/2025-09-01-my-productivity-workflow-2025",
           "title": "信息流 (2025)",
           "score": 0.694216
-        },
-        {
-          "post_key": "posts/2023-01-04-ac2022.md",
-          "content_path": "posts/2023-01-04-ac2022",
-          "title": "2022年简单回顾和2023新年展望",
-          "score": 0.693772
         }
       ]
     },
@@ -1045,10 +1045,10 @@
           "score": 0.741892
         },
         {
-          "post_key": "posts/2025-08-29-hardware-bandwidth.md",
-          "content_path": "posts/2025-08-29-hardware-bandwidth",
-          "title": "硬件带宽",
-          "score": 0.660457
+          "post_key": "posts/2026-12-05-koreader-notes.md",
+          "content_path": "posts/2026-12-05-koreader-notes",
+          "title": "KOReader 配置备忘",
+          "score": 0.725938
         }
       ]
     },
@@ -1508,6 +1508,12 @@
       "content_path": "posts/2025-07-26-weekend-problem-solving-session",
       "top_similar": [
         {
+          "post_key": "posts/2026-12-05-koreader-notes.md",
+          "content_path": "posts/2026-12-05-koreader-notes",
+          "title": "KOReader 配置备忘",
+          "score": 0.697373
+        },
+        {
           "post_key": "posts/2025-03-04-make-internet-experience-great-again.md",
           "content_path": "posts/2025-03-04-make-internet-experience-great-again",
           "title": "复古就是 Make Internet Experience Great Again",
@@ -1518,12 +1524,6 @@
           "content_path": "posts/2023-01-04-ac2022",
           "title": "2022年简单回顾和2023新年展望",
           "score": 0.666183
-        },
-        {
-          "post_key": "posts/2025-03-31-202503.md",
-          "content_path": "posts/2025-03-31-202503",
-          "title": "至少写完这篇也算是完成了一个待办事项",
-          "score": 0.665934
         }
       ]
     },
@@ -2033,6 +2033,12 @@
       "content_path": "posts/2025-10-15-dictionary",
       "top_similar": [
         {
+          "post_key": "posts/2026-12-05-koreader-notes.md",
+          "content_path": "posts/2026-12-05-koreader-notes",
+          "title": "KOReader 配置备忘",
+          "score": 0.759894
+        },
+        {
           "post_key": "posts/2025-11-16-kobo-koreader-reset.md",
           "content_path": "posts/2025-11-16-kobo-koreader-reset",
           "title": "Kobo KOReader Setup",
@@ -2043,12 +2049,6 @@
           "content_path": "posts/2025-03-04-make-internet-experience-great-again",
           "title": "复古就是 Make Internet Experience Great Again",
           "score": 0.567518
-        },
-        {
-          "post_key": "posts/2025-07-26-weekend-problem-solving-session.md",
-          "content_path": "posts/2025-07-26-weekend-problem-solving-session",
-          "title": "KOReader 和 Stokke Tripp Trapp screw",
-          "score": 0.566239
         }
       ]
     },
@@ -2183,6 +2183,12 @@
       "content_path": "posts/2025-11-16-kobo-koreader-reset",
       "top_similar": [
         {
+          "post_key": "posts/2026-12-05-koreader-notes.md",
+          "content_path": "posts/2026-12-05-koreader-notes",
+          "title": "KOReader 配置备忘",
+          "score": 0.890503
+        },
+        {
           "post_key": "posts/2025-10-15-dictionary.md",
           "content_path": "posts/2025-10-15-dictionary",
           "title": "给 KOReader 加字典",
@@ -2193,12 +2199,6 @@
           "content_path": "posts/2025-03-04-make-internet-experience-great-again",
           "title": "复古就是 Make Internet Experience Great Again",
           "score": 0.683489
-        },
-        {
-          "post_key": "posts/2025-07-26-weekend-problem-solving-session.md",
-          "content_path": "posts/2025-07-26-weekend-problem-solving-session",
-          "title": "KOReader 和 Stokke Tripp Trapp screw",
-          "score": 0.655662
         }
       ]
     },
@@ -2724,6 +2724,31 @@
           "content_path": "posts/2025-06-21-wallpaper-installation",
           "title": "贴墙纸",
           "score": 0.533333
+        }
+      ]
+    },
+    "posts/2026-12-05-koreader-notes.md": {
+      "title": "KOReader 配置备忘",
+      "slug": "koreader-notes",
+      "content_path": "posts/2026-12-05-koreader-notes",
+      "top_similar": [
+        {
+          "post_key": "posts/2025-11-16-kobo-koreader-reset.md",
+          "content_path": "posts/2025-11-16-kobo-koreader-reset",
+          "title": "Kobo KOReader Setup",
+          "score": 0.890503
+        },
+        {
+          "post_key": "posts/2025-10-15-dictionary.md",
+          "content_path": "posts/2025-10-15-dictionary",
+          "title": "给 KOReader 加字典",
+          "score": 0.759894
+        },
+        {
+          "post_key": "posts/2025-06-18-goodbye-kindle.md",
+          "content_path": "posts/2025-06-18-goodbye-kindle",
+          "title": "Kindle: What's yours is mine",
+          "score": 0.725938
         }
       ]
     }

@@ -5,9 +5,16 @@
 # Optional: url (link for title); type = preset (show/tv📺 game🎮 music🎧 book📚 movie🍿 podcast🎙️ restaurant🍳 baby🍼 url🔗) OR any single emoji (e.g. 🏎️ 🎭).
 # Deprecated: icon — use type with the emoji instead.
 
+- date: "2026-12-04"
+  type: podcast
+  title: 重轻：我不愿意再让步什么东西
+  url: https://pca.st/episode/57e714b8-b944-48d7-b509-e9f2bf4b8b79
 - date: "2026-12-03"
   type: 🚴‍♂️
   title: "发现了 [intervals.icu](https://intervals.icu/) 这个网站"
+- date: "2026-12-01"
+  type: url
+  title: "Claude Max 过期前用 Fable 5.2 把金庸小说里的人物和时间整理成了一个关系图/网，slopify 了一下成了个静态网站: [jinyong.rexarski.com](https://jinyong.rexarski.com)"
 - date: "2026-11-30"
   type: restaurant
   title: 王源吉大铁锅

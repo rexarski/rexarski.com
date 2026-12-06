@@ -6,7 +6,7 @@
 # Order doesn't matter — the template sorts by `start` desc.
 items:
   - start: "2026-12-03"
-    text: 看 Blade Runner 2099
+    text: "看 [Blade Runner 2099](https://www.imdb.com/title/tt18224594/)"
   - start: "2026-12-01"
     text: "挑战 [24 Days of Zwiftmas](https://zwiftinsider.com/24-days-of-zwiftmas/)"
   - start: "2026-12-01"
