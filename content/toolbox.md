@@ -7,7 +7,7 @@ title = "工具箱"
 ## 基调和实操
 
 
-updated on 2026-12-05
+updated on 2026-12-12
 
 ### 基调
 
@@ -52,7 +52,6 @@ brew install tw93/tap/mole
 brew tap d12frosted/emacs-plus
 brew install djetelina/tap/cheznav
 brew install --cask abue-ammar/tinycast/tinycast
-brew install can1357/tap/omp
 
 # install
 brew install "${cli_tools[@]}"
@@ -229,7 +228,6 @@ sudo scutil --set HostName new-host-name
 - [Nicotine+](https://nicotine-plus.org)
 - [Obsidian](https://obsidian.md)
 - [Obsidian Web Clipper](https://stephango.com/obsidian-web-clipper)
-- [omp — a coding agent with the IDE wired in](https://omp.sh/)
 - [OpenLogi](https://github.com/AprilNEA/OpenLogi)
 - [OpenMTP](https://github.com/ganeshrvel/openmtp)
 - [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer)
@@ -332,6 +330,7 @@ sudo scutil --set HostName new-host-name
 - ~~[Numi](https://numi.app/)~~
 - ~~[Ollama](https://github.com/jmorganca/ollama)~~
 - ~~[OmniWM](https://github.com/OmniNull/OmniWM)~~
+- ~~[omp — a coding agent with the IDE wired in](https://omp.sh/)~~
 - ~~[OrbStack](https://orbstack.dev/)~~
 - ~~[Orca](https://onorca.dev/)~~
 - ~~[OpenEmu](https://github.com/OpenEmu/OpenEmu)~~
