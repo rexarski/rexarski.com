@@ -14,6 +14,20 @@
   to = "https://wodpitstops.netlify.app/:splat"
   status = 200
 
+# jinyong moved to its own subdomain. "/jinyong" also matches "/jinyong/"
+# (Netlify normalises the trailing slash); the splat rule keeps deep links.
+[[redirects]]
+  from = "/jinyong"
+  to = "https://jinyong.rexarski.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/jinyong/*"
+  to = "https://jinyong.rexarski.com/:splat"
+  status = 301
+  force = true
+
 # HTML pages intentionally have no header rule: Netlify's default is
 # "public, max-age=0, must-revalidate" with an ETag, so browsers revalidate
 # every visit (fresh after deploys) but still get cheap 304s.
