@@ -5,6 +5,18 @@
 # Optional: url (link for title); type = preset (show/tv📺 game🎮 music🎧 book📚 movie🍿 podcast🎙️ restaurant🍳 baby🍼 url🔗) OR any single emoji (e.g. 🏎️ 🎭).
 # Deprecated: icon — use type with the emoji instead.
 
+- date: "2026-12-12"
+  type: 🛠️
+  title: "Snapmaker U1 终于打印了一件大而有用的东西：沥水篮"
+- date: "2026-12-11"
+  type: music
+  title: Trendsetter
+  note: NBA Cup间隙 Google Pixel的广告, 带我认识了 Connor Price
+  url: https://music.apple.com/us/album/trendsetter/1731644151?i=1731644153
+- date: "2026-12-11"
+  type: ⌨️
+  title: 给键盘 lubing 很解压
+  note: 成果也很令人满足
 - date: "2026-12-04"
   type: podcast
   title: 重轻：我不愿意再让步什么东西
