@@ -6,6 +6,11 @@
 # Deprecated: icon — use type with the emoji instead.
 
 - date: "2026-12-12"
+  type: movie
+  title: You Can See Everything
+  note: Apple TV 上买的第二部电影，本年度最期待的电影（之一吧？），评分 7/7
+  url: https://letterboxd.com/film/you-can-see-everything/
+- date: "2026-12-12"
   type: 🛠️
   title: "Snapmaker U1 终于打印了一件大而有用的东西：沥水篮"
 - date: "2026-12-11"
@@ -67,6 +72,11 @@
   type: baby
   title: 生我的气了
   note: 虽然是生了爸爸的气，但是另一方面看到她会很有目的性表达自己情绪，也算是看见了她的成长。
+- date: "2026-11-19"
+  type: movie
+  title: The Odyssey
+  note: Apple TV 上买的第一部电影，评分 6/7
+  url: https://letterboxd.com/film/the-odyssey-2026/
 - date: "2026-11-12"
   type: baby
   title: 噜噜会自己从趴着站起来了！
