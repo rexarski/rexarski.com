@@ -1,6 +1,6 @@
 {{- /* Posts per week, one row per year (homepage). Tints of the accent; no
        legend and no axis: darker is more, each cell names its week on hover. */ -}}
-{{ $pages := where (where site.RegularPages "Type" "in" (slice "posts" "zh")) "Params.draft" "!=" true }}
+{{ $pages := where (where site.RegularPages "Type" "in" (slice "posts" "zh")) "Draft" "!=" true }}
 {{ $scratch := newScratch }}
 {{ $scratch.Set "weeks" dict }}
 {{ range $pages }}

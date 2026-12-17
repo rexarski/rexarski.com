@@ -19,7 +19,7 @@ In this presentation, we will cover the basics of adversarial examples in NLP, d
 
 I had a chat with [ChatGPT](https://chat.openai.com/) yesterday and asked it to role-play as a sentiment analysis model.
 
-![](/images/posts/adversarial-01.jpg)
+![ChatGPT role-playing a sentiment model: swapping trade for graded turns neutral into negative, while sent stays neutral](/images/posts/adversarial-01.jpg)
 
 Seems that I fooled it once, but not twice. The "typos" I tried to feed ChatGPT, are called **adversarial examples**.
 
@@ -27,7 +27,7 @@ Seems that I fooled it once, but not twice. The "typos" I tried to feed ChatGPT,
 
 A computer vision adversarial example:
 
-![img](https://textattack.readthedocs.io/en/latest/_images/pig_airliner.png)
+![A computer-vision adversarial example: a pig photo the model labels as an airliner](https://textattack.readthedocs.io/en/latest/_images/pig_airliner.png)
 
 More generally:
 
@@ -48,15 +48,15 @@ Adversarial attacks in NLP involve crafting inputs (text) to fool a model into m
 
 Attacks can be grouped into two categories, based on two 'similarities' (visual and semantical):
 
-![](https://textattack.readthedocs.io/en/latest/_images/mr_aes.png)
+![Attack types in TextAttack, grouped by visual and semantic similarity](https://textattack.readthedocs.io/en/latest/_images/mr_aes.png)
 
 Another extreme example:
 
-![](/images/posts/adversarial-02.jpg)
+![A character-level attack: Attacks becomes Assaults, quarantine becomes buarantine, seven becomes beven](/images/posts/adversarial-02.jpg)
 
 ## Attack workflow
 
-![](https://github.com/QData/TextAttack/raw/master/docs/_static/imgs/overview.png)
+![TextAttack's workflow: wrap the victim model, define an Attack, run the Attacker](https://github.com/QData/TextAttack/raw/master/docs/_static/imgs/overview.png)
 
 To summarize the workflow, we need:
 
@@ -65,7 +65,7 @@ To summarize the workflow, we need:
 3. Create an `Attacker` object, feed the dataset, and initiate the attack.
 
 [^3]: [Four Components of TextAttack Attacks](https://textattack.readthedocs.io/en/latest/1start/attacks4Components.html)
-[^4]: This is super cool as we can utilize [Attack Recipes API](https://textattack.readthedocs.io/en/latest/3recipes/attack_recipes.html) and run it directly from command line. ![gif](https://camo.githubusercontent.com/ac4ed19357613a3af9073841808bd36649f1de152d724b6fc3a3c4baf63461b5/68747470733a2f2f6a786d6f2e696f2f66696c65732f7465787461747461636b2e676966)
+[^4]: This is super cool as we can utilize [Attack Recipes API](https://textattack.readthedocs.io/en/latest/3recipes/attack_recipes.html) and run it directly from command line. ![Running a TextAttack attack recipe from the command line](https://camo.githubusercontent.com/ac4ed19357613a3af9073841808bd36649f1de152d724b6fc3a3c4baf63461b5/68747470733a2f2f6a786d6f2e696f2f66696c65732f7465787461747461636b2e676966)
 
 ## Adversarial robustness: a metric
 
@@ -116,7 +116,7 @@ Something about TextAttack that is really outstanding its reproducibility. For e
 
 But the story should never end here. Just like we should never feel satisfied with an F1-score. Getting back to the training procedure, incorporating the [adversarial training](https://adversarial-ml-tutorial.org/adversarial_training/) and pushing the boundary of model robustness is, naturally, the next step. But that's just another story to tell.
 
-![](https://miro.medium.com/max/1400/0*dQNOGdJTPrkdCtUP)
+![The TextAttack framework: developing attacks, and using them for data augmentation and adversarial training](https://miro.medium.com/max/1400/0*dQNOGdJTPrkdCtUP)
 
 ## References
 
@@ -140,7 +140,7 @@ But the story should never end here. Just like we should never feel satisfied wi
 
 昨天我和[ChatGPT](https://chat.openai.com/)进行了交谈，让它扮演情感分析模型的角色。
 
-![](/images/posts/adversarial-01.jpg)
+![ChatGPT 扮演情感模型的对话截图：把 trade 换成 graded，neutral 就被判成 negative；换成 sent 又回到 neutral](/images/posts/adversarial-01.jpg)
 
 看起来我骗了一次，但没骗两次。我试图喂给ChatGPT的“拼写错误”被称为**对抗性样本**。
 
@@ -148,7 +148,7 @@ But the story should never end here. Just like we should never feel satisfied wi
 
 计算机视觉的对抗性样本：
 
-![img](https://textattack.readthedocs.io/en/latest/_images/pig_airliner.png)
+![计算机视觉的对抗性样本示例：加一点人眼看不出的扰动，猪的图片就被判成客机](https://textattack.readthedocs.io/en/latest/_images/pig_airliner.png)
 
 更一般地：
 
@@ -165,15 +165,15 @@ NLP中的对抗性攻击涉及制作输入（文本）以欺骗模型做出错�
 
 攻击可以根据两种“相似性”（视觉和语义）分为两类：
 
-![](https://textattack.readthedocs.io/en/latest/_images/mr_aes.png)
+![TextAttack 文档中按视觉与语义相似度划分的攻击类型示意图](https://textattack.readthedocs.io/en/latest/_images/mr_aes.png)
 
 另一个极端的例子：
 
-![](/images/posts/adversarial-02.jpg)
+![字符级攻击示例：Attacks 改成 Assaults、quarantine 改成 buarantine、seven 改成 beven](/images/posts/adversarial-02.jpg)
 
 ## 攻击工作流程
 
-![](https://github.com/QData/TextAttack/raw/master/docs/_static/imgs/overview.png)
+![TextAttack 工作流程图：包装目标模型、定义 Attack、运行 Attacker](https://github.com/QData/TextAttack/raw/master/docs/_static/imgs/overview.png)
 
 总结工作流程，我们需要：
 
@@ -226,7 +226,7 @@ TextAttack的一个非常突出的特点是其可重复性。例如，我们可�
 
 但故事不应止于此。就像我们不应该对F1分数感到满意一样。回到训练过程，结合[对抗性训练](https://adversarial-ml-tutorial.org/adversarial_training/)并推动模型鲁棒性的边界，自然是下一步。但这又是另一个故事。
 
-![](https://miro.medium.com/max/1400/0*dQNOGdJTPrkdCtUP)
+![TextAttack 框架总览：开发攻击，以及用攻击做数据增强和对抗性训练](https://miro.medium.com/max/1400/0*dQNOGdJTPrkdCtUP)
 
 ## 参考资料
 

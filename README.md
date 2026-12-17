@@ -19,6 +19,8 @@ hugo server --gc -D --disableFastRender --buildFuture
 - `assets/css/main.css`: all styles (minified + fingerprinted by `layouts/partials/style.html`)
 - `content/credo.md`: mottos, /credo/
 - `content/toolbox.md`: /toolbox/
+- `content/colophon.md`: /colophon, the public tech-stack page
+- `static/llms.txt`: the site summary LLMs read
 - `data/now_current.yaml`, `data/now_history.yaml`: /now
 - `data/moments/<year>.yaml`: /moments, one file per year
 - `data/plates.yaml`: /platespotting

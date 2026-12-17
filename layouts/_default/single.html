@@ -10,7 +10,7 @@
     <a href="{{ .Permalink }}">#{{ .LinkTitle | lower }}</a>
     {{- end }}
   </p>
-  {{- with .Params.description }}
+  {{- with .Description }}
   <p class="post-tldr">{{ . }}</p>
   {{- end }}
   <div class="single-post">

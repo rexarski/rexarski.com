@@ -49,3 +49,7 @@ data/post_embeddings.json
 ## Claude Code
 docs/*
 !docs/design.md
+
+## Local agent tooling (pi / Claude Code)
+.claude
+.pi

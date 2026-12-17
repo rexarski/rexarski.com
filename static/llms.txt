@@ -1,0 +1,28 @@
+# rexarski
+
+> 一个用中文写的个人博客，内容以数据、软件、阅读和日常为主。
+
+- 语言：zh-CN，个别页面是英文
+- 站点：https://rexarski.com
+- 全部页面：https://rexarski.com/sitemap.xml
+- 订阅：https://rexarski.com/index.xml
+
+## 页面
+
+- [博文](https://rexarski.com/posts/)：有日期的长文，按年归档
+- [刹那](https://rexarski.com/moments/)：短记录，一行一条
+- [当下](https://rexarski.com/now/)：正在做的事，以及已结束的条目
+- [工具箱](https://rexarski.com/toolbox/)：软件与配置笔记
+- [车牌](https://rexarski.com/platespotting/)：一个收集清单
+- [信条](https://rexarski.com/credo/)：短句
+- [关于](https://rexarski.com/about/)：关于本站和作者
+- [colophon](https://rexarski.com/colophon/)：本站怎么搭的
+
+## 说明
+
+- 正文以中文为主，标签是中文词组，日期写作 `YYYY-MM-DD`。
+- 部分文章经过整理或修订，少数含机器翻译段落，会标注出来。
+
+## 引用
+
+版权归作者。引用、翻译、摘要时请保留链接与署名。文章观点只代表写作当时。

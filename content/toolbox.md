@@ -7,7 +7,7 @@ title = "工具箱"
 ## 基调和实操
 
 
-updated on 2026-12-12
+updated on 2026-12-17
 
 ### 基调
 
@@ -193,6 +193,7 @@ sudo scutil --set HostName new-host-name
 - [Aseprite](https://www.aseprite.org/)
 - [BasicClips](https://basicappleguy.com/basicclips)
 - [BetterTouchTool](https://folivora.ai)
+- [CablePeek](https://github.com/diegobruegger-prog/cablepeek)
 - [calibre](https://calibre-ebook.com/)
 - Claude + [Claude Code](https://claude.com/product/claude-code)
 - [Codexbar](https://github.com/steipete/codexbar)
@@ -260,6 +261,7 @@ sudo scutil --set HostName new-host-name
 - [undercut-f1](https://github.com/JustAman62/undercut-f1)
 - [微信 WeChat](https://www.wechat.com/)
 - [xld](https://tmkk.undo.jp/xld/index_e.html)
+- [yado](https://yado.house/)
 - [Zed](https://zed.dev/)
 - [Zen Browser](https://zen-browser.app)
 - [Zwift](https://www.zwift.com)

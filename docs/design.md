@@ -26,7 +26,7 @@ The scale is six tokens (`--fs-meta` → `--fs-h1`) plus `--fs-display` for page
 
 The site is light only — one palette on `:root` (white `#ffffff`, neutral greys, near-black `#111111`), no `prefers-color-scheme` block, no toggle, no theme JS. `color-scheme: light` on `:root` keeps native controls and neat-annotations' `light-dark()` on the same side. The background is flat: no texture, no dot grid, no entry animations.
 
-The accent (朱红 `--accent`) is deliberately rationed — active nav item, link underlines, the blockquote quote mark, the heatmap and the focus ring. `<mark>` is the one second colour: a yellow highlight (`--mark-bg`). Dividers are plain `--border` hairlines, not dashed. Code blocks use Chroma's `github` style (`[markup.highlight]` in `config.toml`) on `--code-bg`.
+The accent (朱红 `--accent`) is deliberately rationed — active nav item, link underlines, the blockquote quote mark, the heatmap, the focus ring and the text-selection tint (`::selection` mixes the accent 22% into the paper). `<mark>` is the one second colour: a yellow highlight (`--mark-bg`). Dividers are plain `--border` hairlines, not dashed. Code blocks use Chroma's `github` style (`[markup.highlight]` in `config.toml`) on `--code-bg`.
 
 Corners come in two radii, `--radius-sm` (2px: inline code, kbd, chips) and `--radius` (4px: images, code blocks); the homepage portrait is the only circle.
 

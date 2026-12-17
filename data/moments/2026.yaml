@@ -5,6 +5,15 @@
 # Optional: url (link for title); type = preset (show/tv📺 game🎮 music🎧 book📚 movie🍿 podcast🎙️ restaurant🍳 baby🍼 url🔗) OR any single emoji (e.g. 🏎️ 🎭).
 # Deprecated: icon — use type with the emoji instead.
 
+- date: "2026-12-16"
+  type: baby
+  title: 自从学会了猫猫狗狗鸭子怎么叫之后，问她爸爸怎么叫，她说「妈妈」🤦‍♂️
+- date: "2026-12-15"
+  type: baby
+  title: 每天晚上被我拍屁股哄睡之后，噜子居然学会了拍我的腿，朝我笑嘻嘻
+- date: "2026-12-14"
+  type: baby
+  title: 在害怕了许久之后，噜子终于敢于爬 tunnel 了
 - date: "2026-12-12"
   type: movie
   title: You Can See Everything

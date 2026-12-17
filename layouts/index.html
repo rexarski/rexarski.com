@@ -19,7 +19,7 @@
   <a class="home-portrait" href="{{ "/about/" | relURL }}" aria-label="关于"><img src="{{ "/images/rexarski.jpg" | relURL }}" width="72" height="72" alt="rexarski" decoding="async" /></a>
 </section>
 
-{{- $posts := where (where .Site.RegularPages "Type" "in" (slice "zh" "posts")) "Params.draft" "!=" true }}
+{{- $posts := where (where .Site.RegularPages "Type" "in" (slice "zh" "posts")) "Draft" "!=" true }}
 <section class="home-section">
   <p class="section-label">最近写的</p>
   {{- range first 5 $posts.ByDate.Reverse }}
