@@ -4,8 +4,8 @@
 #
 #   <type>(<scope>)[!]: <summary>
 #
-# type: feat | fix | perf | refactor | style | docs | chore; scope: one word, and
-# the only part that may be left out (docs: add CLAUDE.md);
+# type: feat | fix | perf | refactor | style | docs | chore;
+# scope: one of $scopes below; only docs may leave it out (docs: add CLAUDE.md);
 # summary: lowercase start, no trailing period, at most 72 characters.
 #
 # Enable once per clone:  git config core.hooksPath .githooks
@@ -26,6 +26,18 @@ set -l summary (string replace -rf '^(feat|fix|perf|refactor|style|docs|chore)(\
 
 test -n "$summary"
 or fail "subject is not <type>(<scope>): <summary> (type: feat, fix, perf, refactor, style, docs, chore)"
+
+# Keep in sync with the scope list in CLAUDE.md.
+set -l scopes content toolbox netlify site home css git scripts readme
+
+set -l type (string replace -r '^([a-z]+).*$' '$1' -- $subject)
+set -l scope (string replace -rf '^[a-z]+\(([^()]+)\).*$' '$1' -- $subject)
+
+if test -z "$scope"
+    test "$type" = docs; or fail "scope is missing; only docs may leave it out (scopes: $scopes)"
+else if not contains -- $scope $scopes
+    fail "unknown scope '$scope' (scopes: $scopes)"
+end
 
 string match -rq '^\p{Lu}' -- $summary; and fail "summary starts with an uppercase letter"
 string match -q '*.' -- $summary; and fail "summary ends with a period"

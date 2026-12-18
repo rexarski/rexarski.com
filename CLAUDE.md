@@ -66,7 +66,18 @@ Personal Hugo blog. Setup, file locations and data-file formats are in `README.m
   ```
 
   - `type`: `feat` (new site capability), `fix`, `perf` (page weight, load speed), `refactor`, `style` (visual/CSS only), `docs` (README, CLAUDE.md, `docs/design.md`), `chore` (everything else, including all routine content updates). Append `!` after the scope for a breaking change, e.g. `refactor(site)!:`.
-  - `scope`: `content` for data/content edits, `home`, `site`, `toolbox`, `css`, or the area touched. Keep it to one word.
+  - `scope`: one word from this list (`.githooks/commit-msg` rejects anything else). Pick by the files touched, not by how big the change feels:
+    - `content`: everything under `data/` and `content/`, posts and toolbox entries included. A new post is `chore(content)`, not `feat`.
+    - `toolbox`: structural changes to the toolbox page itself (headings, layout, the grid); adding or archiving software is `content`.
+    - `netlify`: `netlify.toml` only, the `HUGO_VERSION` pin included.
+    - `site`: templates, config and anything spanning several pages.
+    - `home`: the homepage only.
+    - `css`: `main.css` only, usually with `style`.
+    - `git`: `.githooks/`, `.gitignore`.
+    - `scripts`: fish scripts and `generate_post_embeddings.py`.
+    - `readme`: `README.md`.
+    - Only `docs` may leave the scope out (`docs: update CLAUDE.md`, `docs: …design.md`).
+    - Adding a scope means adding it to the hook's list and to this list in the same commit.
   - `summary`: imperative, lowercase start, no trailing period, ≤ 72 characters. Chinese page names (当下, 刹那) are fine inside it, matching the repo history.
   - Body: a `-` bullet per area, in the order now / moments / plates / toolbox / about. One commit per batch of content updates; a toolbox script change may ride along with content.
 - Commits are SSH-signed through 1Password. If signing fails from your shell with `1Password: failed to fill whole buffer`, write the message to `.git/COMMIT_MSG_DRAFT` and ask me to run, at the very start of the input line,
