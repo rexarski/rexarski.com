@@ -5,6 +5,11 @@
 # Optional: url (link for title); type = preset (show/tv📺 game🎮 music🎧 book📚 movie🍿 podcast🎙️ restaurant🍳 baby🍼 url🔗) OR any single emoji (e.g. 🏎️ 🎭).
 # Deprecated: icon — use type with the emoji instead.
 
+- date: "2026-12-19"
+  type: url
+  title: These are the good ol' days
+  note: 非常感同身受的博文 也反映了我当下的心境
+  url: https://cassidoo.co/post/good-ol-days/
 - date: "2026-12-16"
   type: baby
   title: 自从学会了猫猫狗狗鸭子怎么叫之后，问她爸爸怎么叫，她说「妈妈」🤦‍♂️

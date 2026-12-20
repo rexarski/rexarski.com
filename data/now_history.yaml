@@ -2,6 +2,18 @@
 # Items are sorted by `end` date, newest first (see now_history shortcode)
 summary: "回顾"
 items:
+  - start: "2026-10-07"
+    end: "2026-12-20"
+    text: 看美食节目导致做饭热情高涨
+  - start: "2026-10-03"
+    end: "2026-12-20"
+    text: "在机核收听[「拉普拉塔往事：在博尔赫斯之前」](https://www.gcores.com/albums/263)系列节目"
+  - start: "2026-07-05"
+    end: "2026-12-20"
+    text: 学习拉花
+  - start: "2026-08-01"
+    end: "2026-12-20"
+    text: 找到了一些看纸质书的乐趣
   - start: "2026-07-11"
     end: "2026-12-05"
     text: 在读 Sanderson 的 Wax and Wayne 系列
