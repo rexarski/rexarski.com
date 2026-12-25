@@ -5,6 +5,25 @@
 # Optional: url (link for title); type = preset (show/tv📺 game🎮 music🎧 book📚 movie🍿 podcast🎙️ restaurant🍳 baby🍼 url🔗) OR any single emoji (e.g. 🏎️ 🎭).
 # Deprecated: icon — use type with the emoji instead.
 
+- date: "2026-12-24"
+  type: url
+  title: TriPod
+  note: 独立开发者 Ben Rice McCarthy 用一个月时间做出来的播客 app，核心是 Podcast Triage 那套收件箱 + 队列玩法
+  url: https://benricemccarthy.com/blog/tripod/
+- date: "2026-12-23"
+  type: 🍞
+  title: 给邻居送面包，「换」回一台二手儿童拖车
+- date: "2026-12-23"
+  type: 📱
+  title: Obsidian iOS native UI 感觉快多了
+  note: 终于不再是 webview 的手感
+- date: "2026-12-23"
+  type: baby
+  title: 噜子自己选书，会一路 no no，直到选到想读的那本为止
+- date: "2026-12-20"
+  type: baby
+  title: 噜子进入了词汇爆发期
+  note: more more、no no、nap nap、du du（坐坐）、row row（要跟她一起划船）、白白
 - date: "2026-12-19"
   type: url
   title: These are the good ol' days

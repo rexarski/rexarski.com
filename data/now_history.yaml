@@ -2,6 +2,9 @@
 # Items are sorted by `end` date, newest first (see now_history shortcode)
 summary: "回顾"
 items:
+  - start: "2026-12-01"
+    end: "2026-12-18"
+    text: "挑战 [24 Days of Zwiftmas](https://zwiftinsider.com/24-days-of-zwiftmas/)"
   - start: "2026-10-07"
     end: "2026-12-20"
     text: 看美食节目导致做饭热情高涨

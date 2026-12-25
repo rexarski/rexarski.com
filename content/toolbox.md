@@ -7,7 +7,7 @@ title = "工具箱"
 ## 基调和实操
 
 
-updated on 2026-12-17
+updated on 2026-12-25
 
 ### 基调
 
@@ -43,8 +43,8 @@ cli_tools=(
 cask_apps=(
   1password 1password-cli ghostty
   anki claude claude-code handy iina keka obsidian maccy
-  lm-studio loop netnewswire orcaslicer shottr skim squirrel-app steam
-  telegram thaw zen
+  loop netnewswire orcaslicer shottr skim squirrel-app steam
+  telegram thaw unsloth zen
 )
 
 # tap repo(s)
@@ -190,6 +190,7 @@ sudo scutil --set HostName new-host-name
 - [1Password](https://1password.com)
 - [Amphetamine](https://apps.apple.com/us/app/amphetamine/id937984704?mt=12)
 - [Anki](https://apps.ankiweb.net)
+- [ArtCraft Launcher](https://getartcraft.com)
 - [Aseprite](https://www.aseprite.org/)
 - [BasicClips](https://basicappleguy.com/basicclips)
 - [BetterTouchTool](https://folivora.ai)
@@ -217,10 +218,10 @@ sudo scutil --set HostName new-host-name
 - [Helium Browser](https://helium.computer)
 - [iina](https://iina.io)
 - [Insta360 Studio](https://www.insta360.com/download)
+- [iOpenPod](https://github.com/TheRealSavi/iOpenPod)
 - [Keka](https://www.keka.io/en/)
 - [KeyCastr](https://github.com/keycastr/keycastr)
 - [Ladybird](https://ladybird.org)
-- [LM Studio](https://lmstudio.ai)
 - [Loop](https://github.com/MrKai77/Loop)
 - [Maccy](https://github.com/p0deje/Maccy)
 - [`mole`](https://github.com/tw93/Mole)
@@ -246,19 +247,19 @@ sudo scutil --set HostName new-host-name
   - [鼠须管](https://rime.im/download/)
   - [东风破](https://github.com/rime/plum)
   - [雾凇拼音](https://github.com/iDvel/rime-ice)
-- [SaneSideButtons](https://github.com/thealpa/SaneSideButtons)
 - [Sequel](https://www.getsequel.app/)
 - [Shottr](https://shottr.cc)
 - [Skim](https://skim-app.sourceforge.io)
 - [Sleeve 2](https://replay.software/sleeve)
 - [Steam](https://store.steampowered.com)
-- [Syncthing](https://syncthing.net/)
 - [Telegram](https://www.telegram.org)
 - [Thaw](https://github.com/thaw-app/Thaw)
 - [Tinycast](https://github.com/abue-ammar/tinycast)
 - [Transmission](https://transmissionbt.com)
 - [Transmit](https://panic.com/transmit/)
+- [Tripod](https://apps.apple.com/us/app/tripod-podcast-player/id6824844745)
 - [undercut-f1](https://github.com/JustAman62/undercut-f1)
+- [Unsloth Desktop](https://unsloth.ai/docs/desktop)
 - [微信 WeChat](https://www.wechat.com/)
 - [xld](https://tmkk.undo.jp/xld/index_e.html)
 - [yado](https://yado.house/)
@@ -296,7 +297,7 @@ sudo scutil --set HostName new-host-name
 - ~~[Deliveries](https://deliveries.app/en.html)~~
 - ~~[Fantastical](https://flexibits.com/fantastical)~~
 - ~~[Figma](https://www.figma.com/)~~
-- ~~Final Cut Pro + Motion + Compressor~~
+- ~~Final Cut Pro + Motion + Compressor + Logic Pro~~
 - ~~[Flighty](https://apps.apple.com/us/app/flighty-live-flight-tracker/id1358823008)~~
 - ~~[Fliqlo Flip Clock](https://fliqlo.com/)~~
 - ~~[geist-font](https://github.com/vercel/geist-font)~~
@@ -314,6 +315,7 @@ sudo scutil --set HostName new-host-name
 - ~~[KeyClu](https://sergii.tatarenkov.name/keyclu/support/)~~
 - ~~[Klack](https://tryklack.com/)~~
 - ~~[Latest](https://max.codes/latest/)~~
+- ~~[LM Studio](https://lmstudio.ai)~~
 - ~~[LocalSend](https://localsend.org)~~
 - ~~[Lunar](https://lunar.fyi/)~~
 - ~~[Mactracker](https://mactracker.ca/)~~
@@ -349,12 +351,14 @@ sudo scutil --set HostName new-host-name
 - ~~[Remind Me Faster](https://apps.apple.com/us/app/remind-me-faster/id985555908)~~
 - ~~[Reminders Menubar](https://github.com/DamascenoRafael/reminders-menubar)~~
 - ~~[Rocket](https://matthewpalmer.net/rocket/)~~
+- ~~[SaneSideButtons](https://github.com/thealpa/SaneSideButtons)~~
 - ~~[Scratchpad](https://apps.apple.com/us/app/scratchpad/id6504040051)~~
 - ~~[SD Card Formatter](https://www.sdcard.org/downloads/formatter/)~~
 - ~~[Shareful](https://sindresorhus.com/shareful)~~
 - ~~[Simple Comic](https://dancingtortoise.github.io/simplecomic/)~~
 - ~~[Spotify](https://open.spotify.com/)~~
 - ~~[Synology Drive Client](https://www.synology.com/en-us/dsm/feature/drive)~~
+- ~~[Syncthing](https://syncthing.net/)~~
 - ~~[Tapestry](https://usetapestry.com/)~~
 - ~~[texifier](https://www.texifier.com/)~~
 - ~~[TimeMachineEditor](https://tclementdev.com/timemachineeditor/)~~
